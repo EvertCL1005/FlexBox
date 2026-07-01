@@ -1,0 +1,17 @@
+.contenedor {
+    display: flex;
+    align-items: baseline;
+    background-color: #ddd;
+    height: 200px;
+}
+
+.caja {
+    background-color: #ff9800;
+    color: white;
+    padding: 20px;
+    margin: 5px;
+    width: 40px;
+}
+.alto{
+    height: 100px;
+}

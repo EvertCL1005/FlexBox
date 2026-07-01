@@ -1,0 +1,18 @@
+.contenedor {
+    display: flex;
+    background-color: #000000;
+    padding: 20px;
+    gap: 10px;
+}
+
+.item {
+    background-color:  #197a26;
+    color: #333;
+    font-size: 1.5rem;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.A1 {order: 2;}
+.B2 {order: 3;}
+.C3 {order: 1;}

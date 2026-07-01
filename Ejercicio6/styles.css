@@ -1,0 +1,21 @@
+.contenedor {
+    display: flex;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    height: 100px;
+    gap: 10px;
+}
+
+.caja {
+    background-color: #197a26;
+    color: white;
+    padding: 30px;
+    margin: 15px;
+    border-radius: 100px;
+    height: auto;
+    text-align: center;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
